@@ -1,2 +1,3 @@
 # hello-web-dev
-Introductory repository for learning GitHub and version control concepts
+This is my repository.
+I am learning GitHub and version control
